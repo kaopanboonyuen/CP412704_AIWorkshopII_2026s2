@@ -152,23 +152,31 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 ---
 
-## 🗓️ Week 01 · Welcome & Project Kickoff
+## 📚 Course Materials
 
-<sub>Let's meet, exchange ideas, and decide what we want to build.</sub>
+<sub>Slides and code for every week live here. Click a badge to open. No setup needed for the labs: they run in Google Colab.</sub>
 
-[![Slides](https://img.shields.io/badge/%F0%9F%93%91_SLIDES-AIWorkshopII__Intro.pdf-EF4444?style=for-the-badge&labelColor=0f172a)](slides/CP412704_AIWorkshopII_Intro.pdf)
+<div align="center">
 
-### 📋 Agenda
+[![All Slides](https://img.shields.io/badge/%F0%9F%93%82_ALL_SLIDES-Browse_the_slides_folder-EF4444?style=for-the-badge&labelColor=0f172a)](https://github.com/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/tree/main/slides)
+[![All Notebooks](https://img.shields.io/badge/%F0%9F%93%93_ALL_NOTEBOOKS-Browse_the_notebooks_folder-F97316?style=for-the-badge&labelColor=0f172a)](https://github.com/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/tree/main/notebooks)
 
-| # | Session | What we cover |
-|:-:|:--|:--|
-| 1 | 👋 **Meet P'Kao** | Introduction and course expectations |
-| 2 | 🌏 **Modern AI Landscape** | Computer Vision, LLMs, Local AI, ASR, and Reinforcement Learning |
-| 3 | 💡 **Project Brainstorming** | Interesting problems and potential AI projects |
-| 4 | 🧭 **Research & Engineering Directions** | Models, datasets, tools, and possible experiments |
-| 5 | 🤝 **Lab Meeting Format** | Weekly progress updates and project discussions |
+</div>
 
-### 🧪 Initial Project Ideas
+<br/>
+
+### 🌱 Week 01 &nbsp;·&nbsp; Welcome & Project Kickoff
+
+> **This week:** P'Kao introduces the course, tours the modern AI landscape (CV, LLMs, Local AI, ASR, RL), and we brainstorm project ideas together. By the end, every team has a starting direction.
+
+| | |
+|:--|:--|
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_01_Slides-CP412704__Week01__Intro.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week01_Intro.pdf) |
+
+<details>
+<summary><b>💡 Initial project ideas from Week 01</b></summary>
+
+<br/>
 
 | | Track | The idea |
 |:-:|:--|:--|
@@ -181,9 +189,25 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 | 🕹️ | **Reinforcement Learning** | Train agents through interactive environments |
 | 🏆 | **RLHF / RLVR** | Feedback-driven and verifiable-reward model training |
 
-### 🎯 Week 01 Goal
+</details>
 
-> By the end of our first meeting, we should have **initial project ideas**, **potential research directions**, and a **starting point for our first experiments**.
+<br/>
+
+### 🧠 Week 02 &nbsp;·&nbsp; Attention Is All You Need
+
+> **This week:** From "where should I look?" to the Transformer. P'Kao walks through attention as a soft dictionary lookup, scaled dot-product, self-attention, multi-head, causal masks, and FlashAttention. Then you **build attention from scratch** in PyTorch and race it against library versions on a tiny Vision Transformer (CIFAR-100).
+
+| | |
+|:--|:--|
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_02_Slides-CP412704__Week02__Attention.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week02_Attention.pdf) |
+| 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week02_Attention_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week02_Attention_Lab_STUDENT.ipynb` |
+
+> [!TIP]
+> In Colab, choose **Runtime → Change runtime type → T4 GPU** before running the final Arena.
+
+<br/>
+
+> 🔜 **More weeks coming.** New slides and labs are added here as we go.
 
 ---
 
