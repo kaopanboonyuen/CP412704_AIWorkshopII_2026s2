@@ -167,7 +167,7 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 ### 🌱 Week 01 &nbsp;·&nbsp; Welcome & Project Kickoff
 
-> **This week:** P'Kao introduces the course, tours the modern AI landscape (CV, LLMs, Local AI, ASR, RL), and we brainstorm project ideas together. By the end, every team has a starting direction.
+> **This week:** I introduce the course, tours the modern AI landscape (CV, LLMs, Local AI, ASR, RL), and we brainstorm project ideas together. By the end, every team has a starting direction.
 
 | | |
 |:--|:--|
@@ -195,7 +195,7 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 ### 🧠 Week 02 &nbsp;·&nbsp; Attention Is All You Need
 
-> **This week:** From "where should I look?" to the Transformer. P'Kao walks through attention as a soft dictionary lookup, scaled dot-product, self-attention, multi-head, causal masks, and FlashAttention. Then you **build attention from scratch** in PyTorch and race it against library versions on a tiny Vision Transformer (CIFAR-100).
+> **This week:** From "where should I look?" to the Transformer. I walk through attention as a soft dictionary lookup, scaled dot-product, self-attention, multi-head, causal masks, and FlashAttention. Then you **build attention from scratch** in PyTorch and race it against library versions on a tiny Vision Transformer (CIFAR-100).
 
 | | |
 |:--|:--|
