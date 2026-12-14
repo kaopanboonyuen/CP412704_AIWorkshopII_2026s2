@@ -207,6 +207,35 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 <br/>
 
+### 👁️ Week 03 &nbsp;·&nbsp; Modern Vision: VLMs, LoRA & How to Read One Paper
+
+> **This week:** A tour of modern vision-language models (vision encoder → projector → LLM, any-to-any, reasoning and MoE models, small on-device VLMs, VLA, multimodal RAG, agents, DPO), then **fine-tuning**: train everything or just a small part? (BitFit, LayerNorm, LoRA, QLoRA, with real numbers). We finish by reading one paper (CLIPFit, Univ. of Tokyo) with a 7-question method. Then you **fine-tune a real VLM** (SmolVLM-256M) to read satellite images and compare **before vs. after**: LoRA vs. partial training vs. full fine-tuning.
+
+| | |
+|:--|:--|
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_03_Slides-CP412704__Week03__Vision__VLM__LoRA.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week03_Vision_VLM_LoRA.pdf) |
+| 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week03_VLM_FineTune_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week03_VLM_FineTune_Lab_CP412704_Week03_VLM_FineTune_Lab_STUDENT.ipynb` |
+
+> [!TIP]
+> In Colab, choose **Runtime → Change runtime type → T4 GPU**. The full lab takes about 8-12 minutes on the free T4. Set `FAST_DEBUG = True` for a 1-2 minute smoke test.
+
+<details>
+<summary><b>📝 Week 03 homework (before next session)</b></summary>
+
+<br/>
+
+| | Task |
+|:-:|:--|
+| 1 | Answer the **7 paper-reading questions** for CLIPFit in your own words |
+| 2 | Compute the LoRA trainable parameters when `d = 1024` and `r = 8` |
+| 3 | Pick **one**: apply LoRA to SmolVLM-256M, **or** freeze CLIP, train only LayerNorm, and compare the results |
+
+</details>
+
+<sub>Credit: slides follow the Hugging Face blog <a href="https://huggingface.co/blog/vlms-2025">"Vision Language Models (Better, faster, stronger)"</a>. The paper is Li et al., Univ. of Tokyo, <a href="https://arxiv.org/abs/2409.16718">arXiv 2409.16718</a> (code: <a href="https://github.com/minglllli/CLIPFit">github.com/minglllli/CLIPFit</a>).</sub>
+
+<br/>
+
 > 🔜 **More weeks coming.** New slides and labs are added here as we go.
 
 ---
