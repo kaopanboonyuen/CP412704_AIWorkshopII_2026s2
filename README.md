@@ -167,7 +167,7 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 ### 🌱 Week 01 &nbsp;·&nbsp; Welcome & Project Kickoff
 
-> **This week:** I introduce the course, tours the modern AI landscape (CV, LLMs, Local AI, ASR, RL), and we brainstorm project ideas together. By the end, every team has a starting direction.
+> **This week:** I introduce the course, tour the modern AI landscape (CV, LLMs, Local AI, ASR, RL), and we brainstorm project ideas together. By the end, every team has a starting direction.
 
 | | |
 |:--|:--|
@@ -214,7 +214,7 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 | | |
 |:--|:--|
 | 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_03_Slides-CP412704__Week03__Vision__VLM__LoRA.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week03_Vision_VLM_LoRA.pdf) |
-| 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week03_VLM_FineTune_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week03_VLM_FineTune_Lab_CP412704_Week03_VLM_FineTune_Lab_STUDENT.ipynb` |
+| 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week03_VLM_FineTune_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week03_VLM_FineTune_Lab_STUDENT.ipynb` |
 
 > [!TIP]
 > In Colab, choose **Runtime → Change runtime type → T4 GPU**. The full lab takes about 8-12 minutes on the free T4. Set `FAST_DEBUG = True` for a 1-2 minute smoke test.
@@ -233,6 +233,19 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 </details>
 
 <sub>Credit: slides follow the Hugging Face blog <a href="https://huggingface.co/blog/vlms-2025">"Vision Language Models (Better, faster, stronger)"</a>. The paper is Li et al., Univ. of Tokyo, <a href="https://arxiv.org/abs/2409.16718">arXiv 2409.16718</a> (code: <a href="https://github.com/minglllli/CLIPFit">github.com/minglllli/CLIPFit</a>).</sub>
+
+<br/>
+
+### 🦾 Week 04 &nbsp;·&nbsp; Qwen4: From LLM to Foundation Model
+
+> **This week:** From LLM to Foundation Model (pre-train → SFT → RL → adapt), then a deep dive into **Qwen4-35B-A3B**, the newest open-weight release: why a 35B model computes only ~3.8B per token (MoE, 256 experts), how a 1M-token context works (Gated DeltaNet + Qwen Sparse Attention), plus PLE and Multi-Token Prediction. Then **run it yourself with Ollama** and **teach it further with LoRA + GRPO**, with the lesson that you pick checkpoints by held-out results, not by training reward.
+
+| | |
+|:--|:--|
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_04_Slides-CP412704__Week04__Qwen4.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week04_Qwen4.pdf) |
+| 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week04_Qwen4_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week04_Qwen4_Lab_STUDENT.ipynb` |
+
+<sub>Credit: slides follow the Hugging Face blog <a href="https://huggingface.co/blog/qwen4">"Welcome Qwen 4: Cutting-edge intelligence on-device"</a> (4 Dec 2026).</sub>
 
 <br/>
 
