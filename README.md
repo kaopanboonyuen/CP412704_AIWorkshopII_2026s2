@@ -236,13 +236,39 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 <br/>
 
-### 🦾 Week 04 &nbsp;·&nbsp; Qwen4: From LLM to Foundation Model
+### 🔍 Week 04 &nbsp;·&nbsp; Paper Reading, Extended
+
+> **This week:** We continue paper reading from Week 03, using the same slides and the 7-question method. Then each of you picks a good AI paper, reads it, and summarizes it.
+
+| | |
+|:--|:--|
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_03_Slides-CP412704__Week03__Vision__VLM__LoRA.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week03_Vision_VLM_LoRA.pdf) |
+
+<details>
+<summary><b>📝 Week 04 homework (before next session)</b></summary>
+
+<br/>
+
+| | Task |
+|:-:|:--|
+| 1 | Find a good AI paper from a venue such as **NeurIPS, ICLR, ICML, CVPR, ICCV, ACL, EMNLP** or **TPAMI** |
+| 2 | Read it |
+| 3 | Write a summary and submit it as your Week 04 homework |
+
+> [!TIP]
+> The **7 paper-reading questions** from Week 03 are a good outline for your summary.
+
+</details>
+
+<br/>
+
+### 🦾 Week 05 &nbsp;·&nbsp; Qwen4: From LLM to Foundation Model
 
 > **This week:** From LLM to Foundation Model (pre-train → SFT → RL → adapt), then a deep dive into **Qwen4-35B-A3B**, the newest open-weight release: why a 35B model computes only ~3.8B per token (MoE, 256 experts), how a 1M-token context works (Gated DeltaNet + Qwen Sparse Attention), plus PLE and Multi-Token Prediction. Then **run it yourself with Ollama** and **teach it further with LoRA + GRPO**, with the lesson that you pick checkpoints by held-out results, not by training reward.
 
 | | |
 |:--|:--|
-| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_04_Slides-CP412704__Week04__Qwen4.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week04_Qwen4.pdf) |
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_05_Slides-CP412704__Week04__Qwen4.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week04_Qwen4.pdf) |
 | 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week04_Qwen4_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week04_Qwen4_Lab_STUDENT.ipynb` |
 
 <sub>Credit: slides follow the Hugging Face blog <a href="https://huggingface.co/blog/qwen4">"Welcome Qwen 4: Cutting-edge intelligence on-device"</a> (4 Dec 2026).</sub>
