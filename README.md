@@ -207,9 +207,9 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 <br/>
 
-### 👁️ Week 03 &nbsp;·&nbsp; Modern Vision: VLMs, LoRA & How to Read One Paper
+### 👁️ Week 03 &nbsp;·&nbsp; Modern Vision: VLMs & LoRA
 
-> **This week:** A tour of modern vision-language models (vision encoder → projector → LLM, any-to-any, reasoning and MoE models, small on-device VLMs, VLA, multimodal RAG, agents, DPO), then **fine-tuning**: train everything or just a small part? (BitFit, LayerNorm, LoRA, QLoRA, with real numbers). We finish by reading one paper (CLIPFit, Univ. of Tokyo) with a 7-question method. Then you **fine-tune a real VLM** (SmolVLM-256M) to read satellite images and compare **before vs. after**: LoRA vs. partial training vs. full fine-tuning.
+> **This week:** A tour of modern vision-language models (vision encoder → projector → LLM, any-to-any, reasoning and MoE models, small on-device VLMs, VLA, multimodal RAG, agents, DPO), then **fine-tuning**: train everything or just a small part? (BitFit, LayerNorm, LoRA, QLoRA, with real numbers). Then you **fine-tune a real VLM** (SmolVLM-256M) to read satellite images and compare **before vs. after**: LoRA vs. partial training vs. full fine-tuning.
 
 | | |
 |:--|:--|
@@ -226,50 +226,61 @@ We meet weekly to share progress, demo experiments, discuss challenges, and plan
 
 | | Task |
 |:-:|:--|
-| 1 | Answer the **7 paper-reading questions** for CLIPFit in your own words |
-| 2 | Compute the LoRA trainable parameters when `d = 1024` and `r = 8` |
-| 3 | Pick **one**: apply LoRA to SmolVLM-256M, **or** freeze CLIP, train only LayerNorm, and compare the results |
+| 1 | Compute the LoRA trainable parameters when `d = 1024` and `r = 8` |
+| 2 | Pick **one**: apply LoRA to SmolVLM-256M, **or** freeze CLIP, train only LayerNorm, and compare the results |
 
 </details>
 
-<sub>Credit: slides follow the Hugging Face blog <a href="https://huggingface.co/blog/vlms-2025">"Vision Language Models (Better, faster, stronger)"</a>. The paper is Li et al., Univ. of Tokyo, <a href="https://arxiv.org/abs/2409.16718">arXiv 2409.16718</a> (code: <a href="https://github.com/minglllli/CLIPFit">github.com/minglllli/CLIPFit</a>).</sub>
+<sub>Credit: slides follow the Hugging Face blog <a href="https://huggingface.co/blog/vlms-2025">"Vision Language Models (Better, faster, stronger)"</a>.</sub>
 
 <br/>
 
-### 🔍 Week 04 &nbsp;·&nbsp; Paper Reading, Extended
+### 🔍 Week 04 &nbsp;·&nbsp; Reading Research Papers
 
-> **This week:** We continue paper reading from Week 03, using the same slides and the 7-question method. Then each of you picks a good AI paper, reads it, and summarizes it.
+> **This week:** How to read a research paper. We walk through one case study (**CLIPFit**, Univ. of Tokyo): the problem, baselines, method, data, results and limitations, using a **7-question method**. Then you pick a paper from an A* conference and summarize it yourself.
 
 | | |
 |:--|:--|
-| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_03_Slides-CP412704__Week03__Vision__VLM__LoRA.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week03_Vision_VLM_LoRA.pdf) |
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_04_Slides-CP412704__Week04__Paper__Reading.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week04_Paper_Reading.pdf) |
+| 📝 **Homework** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week04_Homework_Paper_STUDENT.ipynb) &nbsp; `CP412704_Week04_Homework_Paper_STUDENT.ipynb` |
 
 <details>
-<summary><b>📝 Week 04 homework (before next session)</b></summary>
+<summary><b>📝 Week 04 homework (due Thu 31 Dec 2026, 23:59)</b></summary>
 
 <br/>
 
 | | Task |
 |:-:|:--|
-| 1 | Find a good AI paper from a venue such as **NeurIPS, ICLR, ICML, CVPR, ICCV, ACL, EMNLP** or **TPAMI** |
+| 1 | Pick one paper (2023–2026, main conference) from **ICLR, ICML, NeurIPS, CVPR, ICCV** or **AAAI**. CLIPFit is not allowed |
 | 2 | Read it |
-| 3 | Write a summary and submit it as your Week 04 homework |
-
-> [!TIP]
-> The **7 paper-reading questions** from Week 03 are a good outline for your summary.
+| 3 | Answer the **7 paper-reading questions** in the notebook, in your own words, and submit it |
 
 </details>
 
+<sub>Case-study paper: Li et al., Univ. of Tokyo, <a href="https://arxiv.org/abs/2409.16718">arXiv 2409.16718</a> (code: <a href="https://github.com/minglllli/CLIPFit">github.com/minglllli/CLIPFit</a>).</sub>
+
 <br/>
 
-### 🦾 Week 05 &nbsp;·&nbsp; Qwen4: From LLM to Foundation Model
+<div align="center">
+
+## 🎄 Merry Christmas & Happy New Year 2027 🎆
+
+**To all my students:** stay curious, keep building, and let 2027 be the year your ideas come to life. ✨
+
+<sub>— P'Kao</sub>
+
+</div>
+
+<br/>
+
+### 🦾 Week 05 &nbsp;·&nbsp; Qwen4: From LLM to Foundation Model (First class after New Year 2027)
 
 > **This week:** From LLM to Foundation Model (pre-train → SFT → RL → adapt), then a deep dive into **Qwen4-35B-A3B**, the newest open-weight release: why a 35B model computes only ~3.8B per token (MoE, 256 experts), how a 1M-token context works (Gated DeltaNet + Qwen Sparse Attention), plus PLE and Multi-Token Prediction. Then **run it yourself with Ollama** and **teach it further with LoRA + GRPO**, with the lesson that you pick checkpoints by held-out results, not by training reward.
 
 | | |
 |:--|:--|
-| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_05_Slides-CP412704__Week04__Qwen4.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week04_Qwen4.pdf) |
-| 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week04_Qwen4_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week04_Qwen4_Lab_STUDENT.ipynb` |
+| 📑 **PDF** | [![Slides](https://img.shields.io/badge/%F0%9F%93%91_Week_05_Slides-CP412704__Week05__Qwen4.pdf-EF4444?style=flat-square&labelColor=0f172a)](slides/CP412704_Week05_Qwen4.pdf) |
+| 💻 **Code** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kaopanboonyuen/CP412704_AIWorkshopII_2026s2/blob/main/notebooks/CP412704_Week05_Qwen4_Lab_STUDENT.ipynb) &nbsp; `CP412704_Week05_Qwen4_Lab_STUDENT.ipynb` |
 
 <sub>Credit: slides follow the Hugging Face blog <a href="https://huggingface.co/blog/qwen4">"Welcome Qwen 4: Cutting-edge intelligence on-device"</a> (4 Dec 2026).</sub>
 
